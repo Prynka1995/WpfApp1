@@ -1,0 +1,31 @@
+﻿<Window x:Class="task2.NewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:task2"
+        mc:Ignorable="d"
+        Title="О программе" Height="300" Width="400" WindowStartupLocation="CenterScreen">
+    <Grid HorizontalAlignment="Center">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Простой тектсовый редактор" FontWeight="Bold" Margin="5"></TextBlock>
+        <Image Source="Data/img.png" Grid.Row="1" HorizontalAlignment="Center" Height="100" Margin="5" />
+        <TextBlock Grid.Row="2" Text="Версия: 1.0" Margin="5"/>
+        <TextBlock Grid.Row="3" Text="Дата создания: 03.07.2025" Margin="5"/>
+        <TextBlock Grid.Row="4" Text="Автор: Савин Станислав Владимирович" Margin="5"/>
+        <Button Grid.Row="5" 
+        Name="closeButton"
+        Content="Закрыть" 
+        HorizontalAlignment="Center"
+        Margin="0,10,0,0" Click="closeButton_Click">
+        </Button>
+    </Grid>
+</Window>
