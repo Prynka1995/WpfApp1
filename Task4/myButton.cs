@@ -65,10 +65,6 @@ namespace Task4
             button.Content = newValue == false
                 ? "OFF"
                 : "ON";
-            button.Content = newValue == false
-                ? "OFF"
-                : "ON";
-
         }
 
         // Метод для принудительной коррекции значения
