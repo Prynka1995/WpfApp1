@@ -1,0 +1,40 @@
+﻿<Window x:Class="task2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:task2"
+        mc:Ignorable="d"
+        Title="Простой текстовый редактор" Height="300" Width="500" WindowStartupLocation="CenterScreen">
+    <DockPanel LastChildFill="True">
+        <TextBlock DockPanel.Dock ="Top" Background="Yellow" Height="5" />
+        <TextBlock DockPanel.Dock ="Bottom" Background="Yellow" Height="5"/>
+        <TextBlock DockPanel.Dock ="Left" Background="Yellow" Width="5"/>
+        <TextBlock DockPanel.Dock ="Right" Background="Yellow" Width="5"/>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Orientation="Horizontal">
+                <Button Content="Открыть" Margin="5,10" Padding="5" Click="Open_Click"/>
+                <Button Content="Сохранить как" Margin="5,10" Padding="5" Click="Save_Click"/>
+                <Button Content="О программе" Margin="5,10" Padding="5" Click="About_Click"/>
+            </StackPanel>
+
+            <TextBox x:Name="textBox1" Grid.Row="1"
+        TextWrapping="Wrap"
+        Margin="5" Padding="5"
+        VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto"
+        AcceptsTab="True" AcceptsReturn="True"/>
+
+            <StatusBar Grid.Row="2">
+                <StatusBarItem>
+                    <TextBlock Name="StatusText" Text="Готов"/>
+                </StatusBarItem>
+            </StatusBar>
+        </Grid>
+    </DockPanel>
+</Window>
