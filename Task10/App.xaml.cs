@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace WpfApp1
+namespace Task10
 {
     /// <summary>
     /// Interaction logic for App.xaml
