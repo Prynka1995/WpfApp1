@@ -64,7 +64,6 @@ namespace Task10.ViewModels
             StatusMessage = AuthModel.Authenticate(Username, Password) ? "Успешный вход! Добро пожаловать!" :
             "Введите учетные данные";
             IsSuccess = AuthModel.Authenticate(Username, Password) ? true : false;
-
         }
         public bool CanLoginCommandExecuted(object? parameter)
         {
